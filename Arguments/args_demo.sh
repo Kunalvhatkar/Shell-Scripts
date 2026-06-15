@@ -10,6 +10,7 @@ echo "Total number of arguments: $#"
 if [ $# -gt 0 ]
 then
 echo "All Arguments : $@"
+echo "All Arguments in seperate line : $*"
 else 
 	echo "Pass Arguments for script"
 fi
